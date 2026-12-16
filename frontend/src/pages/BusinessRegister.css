@@ -1,0 +1,180 @@
+
+.business-register-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 18px;
+    background:
+        radial-gradient(circle at top left, rgba(255,204,0,.08), transparent 35%),
+        #101010;
+    color: white;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.business-register-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 38px;
+    border: 1px solid #333;
+    border-radius: 16px;
+    background: #191919;
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+}
+
+.business-back {
+    color: #aaa;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.business-back:hover {
+    color: #ffcc00;
+}
+
+.business-register-heading {
+    text-align: center;
+    margin: 25px 0 30px;
+}
+
+.business-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 17px;
+    border-radius: 14px;
+    background: rgba(255,204,0,.12);
+    color: #ffcc00;
+}
+
+.business-register-heading span {
+    color: #ffcc00;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.business-register-heading h1 {
+    font-size: 29px;
+    margin: 10px 0;
+}
+
+.business-register-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+.business-form-group {
+    margin-bottom: 19px;
+    min-width: 0;
+}
+
+.business-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.business-form-group input,
+.business-form-group select {
+    width: 100%;
+    height: 48px;
+    padding: 0 13px;
+    box-sizing: border-box;
+    border: 1px solid #383838;
+    border-radius: 8px;
+    background: #242424;
+    color: white;
+    outline: none;
+    font-size: 13px;
+}
+
+.business-form-group input:focus,
+.business-form-group select:focus {
+    border-color: #ffcc00;
+}
+
+.business-form-group input::placeholder {
+    color: #777;
+}
+
+.business-form-group select option {
+    background: #242424;
+    color: white;
+}
+
+.business-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.business-submit {
+    width: 100%;
+    height: 51px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #ffcc00;
+    color: #111;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.business-submit:hover {
+    background: #ffdb4d;
+}
+
+.business-submit:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.business-error,
+.business-success {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    font-size: 13px;
+}
+
+.business-error {
+    color: #ff7777;
+    background: rgba(255,70,70,.10);
+}
+
+.business-success {
+    color: #65d991;
+    background: rgba(40,180,100,.10);
+}
+
+.business-note {
+    margin-top: 23px;
+    text-align: center;
+    color: #888;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+@media(max-width: 520px) {
+    .business-register-card {
+        padding: 24px 19px;
+    }
+
+    .business-form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .business-register-heading h1 {
+        font-size: 25px;
+    }
+}
